@@ -1,0 +1,13 @@
+# Erzeugte Ausgaben - gehoeren nicht ins Repo (jeder erzeugt sie selbst)
+csv_output/
+wellness_report.html
+
+# Eingabe-Daten: persoenliche Gesundheitsdaten NICHT mit hochladen
+raw_fit/*.fit
+
+# Python / virtuelle Umgebung
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/

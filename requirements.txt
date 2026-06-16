@@ -1,0 +1,4 @@
+# Benoetigte Python-Pakete. Installieren mit:  pip install -r requirements.txt
+garmin-fit-sdk>=21.0    # offizieller Garmin-Dekoder fuer .fit-Dateien
+pandas>=2.0             # Tabellen einlesen / aufbereiten
+plotly>=5.0             # Diagramme fuer das HTML-Dashboard

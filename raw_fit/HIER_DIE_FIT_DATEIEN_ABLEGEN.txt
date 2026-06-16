@@ -1,0 +1,13 @@
+Lege deine Garmin Wellness-Dateien (*.fit) DIREKT in diesen Ordner.
+
+Beispiel:
+    raw_fit/448804236051_WELLNESS.fit
+    raw_fit/448804250807_SLEEP_DATA.fit
+    raw_fit/448661831745_METRICS.fit
+
+Es ist egal, wie viele Dateien du hineinlegst - sie werden alle zusammen
+ausgewertet. Danach im Hauptordner ausfuehren:
+
+    python run.py
+
+Diese Hinweis-Datei kannst du ignorieren oder loeschen.
